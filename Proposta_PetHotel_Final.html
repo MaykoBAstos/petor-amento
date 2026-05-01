@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page { size: A4; margin: 0; }
+        :root {
+            --primary-color: #000000;
+            --accent-color: #d32f2f;
+            --text-color: #333333;
+            --bg-light: #f9f9f9;
+            --border-color: #e0e0e0;
+        }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; padding: 0; color: var(--text-color); line-height: 1.6; background-color: #f4f4f4; }
+        header { background-color: var(--primary-color); color: white; padding: 30px 20px; text-align: center; border-bottom: 5px solid #444; }
+        .logo-img { max-height: 80px; display: block; margin: 0 auto 10px auto; }
+        .contact-info { font-size: 1rem; color: #cccccc; letter-spacing: 1px; }
+        .hero { background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=2000') center/cover; color: white; padding: 80px 20px; text-align: center; }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 10px; text-transform: uppercase; }
+        .hero p { font-size: 1.2rem; font-weight: 300; }
+        .container { max-width: 900px; margin: 20px auto; background-color: white; padding: 40px; border-radius: 8px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); }
+        .scope-box { background-color: var(--bg-light); border-left: 5px solid var(--primary-color); padding: 20px; margin-bottom: 30px; }
+        h2 { color: var(--primary-color); border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 40px; font-size: 1.5rem; text-transform: uppercase; }
+        .services-grid { display: block; margin-top: 20px; }
+        .service-card { border: 1px solid var(--border-color); border-radius: 6px; overflow: hidden; background: white; margin-bottom: 25px; page-break-inside: avoid; }
+        .service-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+        .service-content { padding: 20px; }
+        .service-content h3 { margin-top: 0; color: var(--primary-color); font-size: 1.2rem; }
+        .price-tag { display: inline-block; background-color: var(--primary-color); color: white; padding: 5px 10px; border-radius: 4px; font-weight: bold; margin-bottom: 15px; }
+        .variation-list { margin: 0; padding-left: 20px; font-size: 0.9rem; color: #555; }
+        .additional-costs { background-color: #fff9f9; border: 1px solid #ffcdd2; padding: 25px; border-radius: 6px; margin-top: 30px; margin-bottom: 30px; page-break-inside: avoid; }
+        .additional-costs h3 { color: var(--accent-color); margin-top: 0; }
+        .technical-note { background-color: var(--primary-color); color: white; padding: 20px; border-radius: 6px; font-size: 0.95rem; page-break-inside: avoid; }
+        footer { background-color: var(--primary-color); color: white; text-align: center; padding: 30px 20px; font-size: 0.9rem; page-break-inside: avoid; }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="font-size: 2.5rem; font-weight: bold; letter-spacing: 4px; color: white;">BASE HUB</div>
+        <div class="contact-info">
+            +1 (407) 399-7282 | basehub7@gmail.com
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Proposta de Serviço</h1>
+        <p>Ambiente Especializado para Hotel Pet</p>
+    </section>
+
+    <div class="container">
+        <div class="scope-box">
+            <strong>Local:</strong> Florida, EUA<br>
+            <strong>Escopo:</strong> Implementação de área recreativa com Pavers, Grama Sintética e Cercamento.
+        </div>
+
+        <h2>Detalhes dos Serviços</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <img src="https://mindfuldesignconsulting.com/wp-content/uploads/2022/05/Outdoor-Area-Design-Concrete-Pavers.jpg" alt="Pavers" class="service-img">
+                <div class="service-content">
+                    <h3>1. Pavers (Áreas de Circulação e Acesso)</h3>
+                    <p>Indicado para áreas de limpeza pesada.</p>
+                    <div class="price-tag">Custo Médio: $12 – $25 / sq. ft.</div>
+                    <strong>Detalhes de Variação:</strong>
+                    <ul class="variation-list">
+                        <li><strong>Padrão vs. Premium:</strong> O uso de pedras naturais (como travertino) ou padrões de assentamento complexos pode elevar o preço para a faixa de $30+.</li>
+                        <li><strong>Selagem Necessária:</strong> Para um hotel pet, a aplicação de selante antiderrapante é fundamental para evitar infiltração de odores no concreto, variando cerca de $1.50/sq. ft. no valor final.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <img src="https://festivalturf.com/wp-content/uploads/2025/07/A-golden-retriever-wanders-through-a-bright-green-dog-park-with-artificial-turf-enjoying-the-outdoor-space-and-sunny-weather-1030x577.jpg" alt="Grama Sintética Pet" class="service-img">
+                <div class="service-content">
+                    <h3>2. Grama Sintética (Sistema Pet-Specific)</h3>
+                    <p>Foco em conforto térmico e drenagem de líquidos.</p>
+                    <div class="price-tag">Custo Médio: $12 – $22 / sq. ft.</div>
+                    <strong>Detalhes de Variação:</strong>
+                    <ul class="variation-list">
+                        <li><strong>Drenagem sobre Concreto:</strong> Como o local é concreto, é obrigatório o uso de painéis de drenagem (AirDrain) por baixo da grama para que a urina flua para o ralo. Isso adiciona cerca de $3 – $5 ao valor por pé quadrado.</li>
+                        <li><strong>Infill Antimicrobiano:</strong> O uso de cristais que neutralizam o amoníaco é o que diferencia uma grama comum de uma própria para hotelaria pet.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS60KTgsHeJHC3cNurXwZy6hZxiKGuKxIhgAC4FGNSSh1rrdmRJ9TxOjsVQWwr9c87U0ScCkHmvAoNmysHH2he6fYm9VFSpo_ZtaLhpqpZO&usqp=CAc" alt="Cerca de Aço" class="service-img">
+                <div class="service-content">
+                    <h3>3. Cerca de Aço Galvanizado (Segurança e Perímetro)</h3>
+                    <p>Alta resistência a mordidas, impactos e umidade.</p>
+                    <div class="price-tag">Custo Médio: $35 – $60 / LF</div>
+                    <strong>Detalhes de Variação:</strong>
+                    <ul class="variation-list">
+                        <li><strong>Fixação em Concreto:</strong> A dificuldade de instalação em concreto exige o uso de bases para parafusar os postes ou perfuração com brocas de diamante (core drilling). Esse fator de dificuldade costuma elevar o custo total do projeto em 15% a 20% em comparação a instalações em terra/grama.</li>
+                        <li><strong>Portões:</strong> Portões com fechamento automático e trincas de segurança (exigência para licenças comerciais de animais) são orçados à parte.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="additional-costs">
+            <h3>Custos Adicionais de Preparação</h3>
+            <strong>Nivelamento de Piso (Floor Leveling)</strong><br>
+            <strong>Valor à parte:</strong> $2.00 a $4.50 por sq. ft.<br>
+            <p><strong>Por que aplicar:</strong> Em áreas de concreto pré-existentes, o nivelamento é crítico para garantir que o escoamento de água siga para os ralos e não crie poças sob a grama sintética ou os pavers, o que geraria mau cheiro e proliferação de bactérias.</p>
+        </div>
+
+        <div class="technical-note">
+            <strong>Nota Técnica:</strong> O facto de o chão ser de concreto aumenta o tempo de execução e exige maquinaria pesada de corte e perfuração, o que posiciona o orçamento final mais próximo do limite superior das médias apresentadas.
+        </div>
+
+    </div>
+
+    <footer>
+        <strong>BaseHub LLC</strong><br>
+        Construção e Handyman Services - Florida, EUA<br>
+        &copy; 2026 Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
